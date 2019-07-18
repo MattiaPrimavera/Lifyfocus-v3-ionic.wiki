@@ -9,3 +9,11 @@
   - new task
   - edit task
   - postpone task
+
+## To Do
+- **Backup data**: free way to backup data with a `cron` job 
+- **Markdown support/preview**
+- show priority
+- share task with (sms, other apps ...)
+- export all tasks (csv ?)
+- linter & formatter
