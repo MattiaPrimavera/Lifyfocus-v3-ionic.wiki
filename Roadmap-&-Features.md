@@ -14,6 +14,9 @@
 - **Backup data**: free way to backup data with a `cron` job 
 - **Markdown support/preview**
 - show priority
+- tags
+- animations
 - share task with (sms, other apps ...)
 - export all tasks (csv ?)
 - linter & formatter
+- Unit test login
